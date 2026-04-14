@@ -28,6 +28,18 @@
 
 `bash scripts/ft_vim_tiny_upernet.sh`
 
+If you want to train on b-IAILD with the Vim small config and a single GPU:
+
+`bash scripts/train_biaild.sh`
+
+## Visualize b-IAILD results
+
+After training, run the visualization helper to generate before/after/actual/predicted images and an HTML viewer:
+
+`python scripts/vis_biaild_html.py configs/vim/upernet/upernet_vim_small_patch16_512_biaild.py <checkpoint.pth> --split val --num-samples 4 --out-dir work_dirs/biaild_vis`
+
+Then open `work_dirs/biaild_vis/index.html` in your browser.
+
 ## Test Your VimSeg
 
 `bash scripts/eval_vim_tiny_upernet.sh`

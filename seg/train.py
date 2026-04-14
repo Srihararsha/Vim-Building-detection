@@ -6,8 +6,9 @@ import time
 
 import mmcv
 import torch
-from mmcv.runner import init_dist
-from mmcv.utils import Config, DictAction, get_git_hash
+from mmcv.utils import get_git_hash
+from mmengine.dist import init_dist
+from mmengine.config import Config, DictAction
 
 from mmseg import __version__
 from mmseg.apis import set_random_seed
@@ -17,6 +18,7 @@ from mmseg.models import build_segmentor
 from mmseg.utils import collect_env, get_root_logger
 
 from backbone import vim
+import datasets  # Register custom datasets and pipelines
 
 def parse_args():
     parser = argparse.ArgumentParser(description='Train a segmentor')

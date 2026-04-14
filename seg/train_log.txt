@@ -1,0 +1,37 @@
+No CUDA runtime is found, using CUDA_HOME='/usr'
+/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmcv/__init__.py:20: UserWarning: On January 1, 2023, MMCV will release v2.0.0, in which it will remove components related to the training process and add a data transformation module. In addition, it will rename the package names mmcv to mmcv-lite and mmcv-full to mmcv. See https://github.com/open-mmlab/mmcv/blob/master/docs/en/compatibility.md for more details.
+  warnings.warn(
+/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmcv/cnn/bricks/transformer.py:33: UserWarning: Fail to import ``MultiScaleDeformableAttention`` from ``mmcv.ops.multi_scale_deform_attn``, You should install ``mmcv-full`` if you need this module. 
+  warnings.warn('Fail to import ``MultiScaleDeformableAttention`` from '
+Traceback (most recent call last):
+  File "/home/janani/Harsha_projects/vim/Vim/seg/train.py", line 14, in <module>
+    from mmseg.apis import set_random_seed
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/apis/__init__.py", line 2, in <module>
+    from .inference import inference_segmentor, init_segmentor, show_result_pyplot
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/apis/inference.py", line 9, in <module>
+    from mmseg.models import build_segmentor
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/models/__init__.py", line 2, in <module>
+    from .backbones import *  # noqa: F401,F403
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/models/backbones/__init__.py", line 7, in <module>
+    from .fast_scnn import FastSCNN
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/models/backbones/fast_scnn.py", line 7, in <module>
+    from mmseg.models.decode_heads.psp_head import PPM
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/models/decode_heads/__init__.py", line 2, in <module>
+    from .ann_head import ANNHead
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/models/decode_heads/ann_head.py", line 8, in <module>
+    from .decode_head import BaseDecodeHead
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/models/decode_heads/decode_head.py", line 12, in <module>
+    from ..losses import accuracy
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/models/losses/__init__.py", line 6, in <module>
+    from .focal_loss import FocalLoss
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmseg/models/losses/focal_loss.py", line 6, in <module>
+    from mmcv.ops import sigmoid_focal_loss as _sigmoid_focal_loss
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmcv/ops/__init__.py", line 3, in <module>
+    from .active_rotated_filter import active_rotated_filter
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmcv/ops/active_rotated_filter.py", line 10, in <module>
+    ext_module = ext_loader.load_ext(
+  File "/home/janani/Harsha_projects/vim/Vim/venv_vim/lib/python3.10/site-packages/mmcv/utils/ext_loader.py", line 13, in load_ext
+    ext = importlib.import_module('mmcv.' + name)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+ImportError: libc10_cuda.so: cannot open shared object file: No such file or directory
